@@ -1,0 +1,58 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Caches and tests
+.pytest_cache/
+.coverage
+htmlcov/
+*.log
+
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# IDE and Editor configs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Operating System files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+
+# Archives and temporary files
+*.zip
+*.tar.gz
+*.rar
+*.tmp
+*.bak
+*.swp
+
+# Local database containing inspection records / PII
+database/*.db
+database/*.sqlite*
+!database/.gitkeep
+
+# Inspection storage (uploaded vehicle images, annotated results, generated PDFs)
+storage/uploads/*
+storage/results/*
+storage/reports/*
+!storage/uploads/.gitkeep
+!storage/results/.gitkeep
+!storage/reports/.gitkeep
+
+# Output and prediction artifacts
+outputs/*
+!outputs/.gitkeep

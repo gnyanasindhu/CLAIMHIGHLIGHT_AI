@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4aa8ff"/>
+      <stop offset=".55" stop-color="#1f6fe0"/>
+      <stop offset="1" stop-color="#0f3f9e"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#cfe6ff"/>
+      <stop offset="1" stop-color="#5f8fcb"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9db9e6" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#9db9e6" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#fff" stop-opacity=".9"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- city silhouette -->
+  <g fill="#9ab4dd" opacity=".35">
+    <rect x="40" y="90" width="60" height="210"/>
+    <rect x="110" y="40" width="70" height="260"/>
+    <rect x="190" y="120" width="50" height="180"/>
+    <rect x="250" y="70" width="80" height="230"/>
+    <rect x="340" y="130" width="55" height="170"/>
+    <rect x="405" y="55" width="75" height="245"/>
+    <rect x="490" y="110" width="60" height="190"/>
+  </g>
+  <g fill="#fff" opacity=".35">
+    <rect x="122" y="60" width="8" height="8"/><rect x="140" y="60" width="8" height="8"/><rect x="158" y="60" width="8" height="8"/>
+    <rect x="122" y="84" width="8" height="8"/><rect x="140" y="84" width="8" height="8"/><rect x="158" y="84" width="8" height="8"/>
+    <rect x="265" y="90" width="8" height="8"/><rect x="283" y="90" width="8" height="8"/><rect x="301" y="90" width="8" height="8"/>
+    <rect x="420" y="75" width="8" height="8"/><rect x="438" y="75" width="8" height="8"/><rect x="456" y="75" width="8" height="8"/>
+  </g>
+  <ellipse cx="330" cy="215" rx="300" ry="120" fill="url(#glow)" opacity=".5"/>
+
+  <!-- floor reflection -->
+  <rect x="0" y="300" width="640" height="100" fill="url(#floor)"/>
+  <ellipse cx="330" cy="318" rx="240" ry="22" fill="#0b2a5b" opacity=".28"/>
+
+  <!-- car body -->
+  <path d="M70 262c0-18 10-30 30-35l72-18c14-14 36-42 70-52 42-12 100-12 140 4 22 9 40 28 56 44l50 14c26 7 40 18 40 42v22c0 8-6 14-14 14H84c-8 0-14-6-14-14v-17z" fill="url(#body)"/>
+  <!-- roof highlight -->
+  <path d="M236 157c42-12 100-12 140 4 16 7 30 20 44 34H196c10-16 24-30 40-38z" fill="#fff" opacity=".12"/>
+  <!-- windows -->
+  <path d="M214 205c10-16 22-30 42-38 30-10 68-10 96 0 14 5 28 18 40 38H214z" fill="url(#glass)"/>
+  <path d="M322 168v37" stroke="#1f6fe0" stroke-width="5"/>
+  <!-- belt line -->
+  <path d="M96 238h470" stroke="#7cc2ff" stroke-width="2" opacity=".6"/>
+  <!-- door cuts -->
+  <path d="M322 205v70M236 205v70M420 205v60" stroke="#0f3f9e" stroke-width="2" opacity=".55"/>
+  <!-- handles -->
+  <rect x="285" y="226" width="22" height="5" rx="2.5" fill="#cfe6ff"/>
+  <rect x="380" y="226" width="22" height="5" rx="2.5" fill="#cfe6ff"/>
+  <!-- headlight / taillight -->
+  <path d="M556 232c18 2 32 6 38 14-14 2-30 0-44-4z" fill="#fff"/>
+  <path d="M556 232c18 2 32 6 38 14" stroke="#9fd6ff" stroke-width="3" fill="none"/>
+  <path d="M72 236c-4 6-4 14 0 20l18-3v-16z" fill="#ff5a5a"/>
+  <!-- grille / lower trim -->
+  <path d="M96 288h468" stroke="#0b2a5b" stroke-width="6" opacity=".55"/>
+
+  <!-- wheels -->
+  <g>
+    <circle cx="190" cy="288" r="44" fill="#0c1730"/>
+    <circle cx="190" cy="288" r="30" fill="#c9d6ea"/>
+    <circle cx="190" cy="288" r="12" fill="#5b6f94"/>
+    <g stroke="#7d93b8" stroke-width="4"><path d="M190 260v56M162 288h56M170 268l40 40M210 268l-40 40"/></g>
+    <circle cx="470" cy="288" r="44" fill="#0c1730"/>
+    <circle cx="470" cy="288" r="30" fill="#c9d6ea"/>
+    <circle cx="470" cy="288" r="12" fill="#5b6f94"/>
+    <g stroke="#7d93b8" stroke-width="4"><path d="M470 260v56M442 288h56M450 268l40 40M490 268l-40 40"/></g>
+  </g>
+
+  <!-- detection overlay -->
+  <g fill="none" stroke="#25e0a0" stroke-width="3" stroke-dasharray="8 5">
+    <rect x="430" y="236" width="92" height="44" rx="4"/>
+  </g>
+  <rect x="430" y="214" width="94" height="20" rx="4" fill="#25e0a0"/>
+  <text x="438" y="229" font-family="Inter, Arial, sans-serif" font-size="12" font-weight="700" fill="#06352a">dent 0.91</text>
+</svg>
